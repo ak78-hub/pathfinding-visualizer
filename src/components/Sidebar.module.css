@@ -1,0 +1,145 @@
+.sidebar {
+  width: 220px;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.section {}
+
+.sectionTitle {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* Tool grid */
+.toolGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.toolBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.toolBtn:hover { border-color: var(--border2); color: var(--text); }
+.toolBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.toolBtn.active {
+  border-color: var(--accent);
+  background: rgba(108, 99, 255, 0.15);
+  color: var(--accent2);
+}
+
+.toolDot {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.wall { background: var(--cell-wall); border: 2px solid rgba(255,255,255,0.2); }
+.start { background: var(--cell-start); }
+.end { background: var(--cell-end); }
+.erase { background: var(--cell-empty); border: 2px dashed rgba(255,255,255,0.2); }
+
+/* Speed */
+.speedControl { display: flex; flex-direction: column; gap: 6px; }
+
+.speedLabel {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Maze */
+.mazeBtns { display: flex; flex-direction: column; gap: 6px; }
+
+.mazeBtn {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border2);
+  background: var(--surface2);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.mazeBtn:hover { background: #222736; border-color: rgba(255,255,255,0.2); }
+.mazeBtn:active { transform: scale(0.97); }
+.mazeBtn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+
+/* Stats */
+.statsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.statCard {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.statValue {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent2);
+  display: block;
+  line-height: 1;
+  margin-bottom: 3px;
+}
+
+.statLabel {
+  font-size: 9px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Legend */
+.legendList { display: flex; flex-direction: column; gap: 7px; }
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.legendDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}

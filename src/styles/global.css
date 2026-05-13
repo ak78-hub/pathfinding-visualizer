@@ -1,0 +1,56 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0d0f14;
+  --surface: #13161d;
+  --surface2: #1a1e28;
+  --border: rgba(255, 255, 255, 0.07);
+  --border2: rgba(255, 255, 255, 0.14);
+  --text: #e8eaf0;
+  --muted: #5c287b;
+  --accent: #6c63ff;
+  --accent2: #b06cff;
+  --green: #3ddc97;
+  --red: #ff5d5d;
+  --yellow: #ffd166;
+  --cyan: #4cc9f0;
+  --orange: #f4845f;
+
+  --cell-empty: #16191f;
+  --cell-wall: #69398f;
+  --cell-start: #3ddc97;
+  --cell-end: #ff5d5d;
+  --cell-visited: #6c63ff;
+  --cell-frontier: #b06cff;
+  --cell-path: #ffd166;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Sora', sans-serif;
+}
+
+button {
+  font-family: 'Sora', sans-serif;
+}
+
+select {
+  font-family: 'Sora', sans-serif;
+}
+
+input[type='range'] {
+  accent-color: var(--accent);
+  cursor: pointer;
+  height: 4px;
+  width: 100%;
+}
